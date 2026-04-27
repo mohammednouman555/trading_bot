@@ -1,0 +1,19 @@
+2025-09-08 19:05:12,410 - INFO - Balance initialized: 10000 USDT
+2025-09-08 19:06:03,118 - INFO - BUY order executed at 111000 USDT | Quantity: 0.05 BTC | Cost: 5550 USDT
+2025-09-08 19:07:45,332 - INFO - SELL order executed at 111200 USDT | Quantity: 0.05 BTC | Profit: 10.0 USDT
+2025-09-08 19:09:02,223 - INFO - LIMIT BUY order placed at 110500 USDT | Quantity: 0.1 BTC
+2025-09-08 19:11:47,618 - INFO - STOP-LIMIT SELL order placed | Stop: 111300 USDT | Limit: 111200 USDT | Quantity: 0.1 BTC
+2025-09-08 19:13:55,901 - INFO - Balance checked: 10460 USDT
+2025-09-12 16:34:37,852 - INFO - Checked balance: 10000 USDT
+2025-09-12 16:35:40,084 - INFO - STOP-LIMIT SELL 1.0 BTC | Stop=100000.0, Limit=99999.0
+2025-09-12 16:35:50,239 - INFO - Checked balance: 10000 USDT
+2025-09-12 16:36:03,441 - ERROR - Error placing order: Insufficient balance to buy
+2025-09-12 16:38:19,770 - INFO - Checked balance: 10000 USDT
+2026-04-27 11:42:59,585 - ERROR - Error placing order: Insufficient balance to buy
+2026-04-27 11:43:05,125 - INFO - Checked balance: 10000 USDT
+2026-04-27 11:44:37,430 - INFO - BUY 0.01 BTC at 111000
+2026-04-27 11:44:50,024 - INFO - SELL 0.01 BTC at 111000, Profit=0.0
+2026-04-27 11:45:11,187 - ERROR - Error placing order: Insufficient balance to buy
+2026-04-27 11:45:19,972 - INFO - Checked balance: 10000.0 USDT
+2026-04-27 11:45:33,511 - ERROR - Error placing order: Insufficient balance to buy
+2026-04-27 11:45:46,996 - ERROR - Error placing order: Insufficient balance to buy
